@@ -5,7 +5,7 @@ Welcome to the Planta-Undimotriz-para-Valparaiso wiki!
 {C4} EVALUAR
 {C5} SELECCIONAR
 
-{C1} Diseño en base a elementos finitos del Mecanismo base para la producción de energia electrica en función del movimiento de la superficie marina en Valparaíso (Muelle Prat) Fuerte Esmeralda, Molo de abrigo.
+{C1} Diseño en base a elementos finitos del Mecanismo base para la producción de energia electrica en función del movimiento de la superficie marina en Valparaíso (Muelle Prat) o  Fuerte Esmeralda, Molo de abrigo o Escuela de Ciencias del Mar PUCV (SECTOR MEMBRILLO).
 
 {C2} ENERGIA MECÁNICA ---[CIRCUITO CERRADO DE AGUA A PRESIÓN]---> ENERGIA ELECTRICA.
 
